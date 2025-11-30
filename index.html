@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site de Página Única</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <a href="#hero" class="logo">MeuSite</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#hero">Início</a></li>
+                    <li><a href="#gallery">Galeria</a></li>
+                    <li><a href="#testimonials">Depoimentos</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-icon" aria-label="Abrir menu">
+                &#9776;
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Sua Jornada Começa Aqui!</h1>
+                    <p>Descubra um mundo de possibilidades e cores vibrantes que inspiram.</p>
+                    <a href="#gallery" class="btn-primary">Explorar Agora</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2>Nossa Galeria Vibrante</h2>
+                <div class="gallery-grid">
+                    <img src="/assets/cores-vibrantes.png" alt="Cores vibrantes abstratas">
+                    <img src="/assets/arte-digital.png" alt="Arte digital colorida">
+                    <img src="/assets/paisagem-surreal.png" alt="Paisagem surreal colorida">
+                    <img src="/assets/pintura-expressionista.png" alt="Pintura expressionista vibrante">
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <h2>O Que Nossos Clientes Dizem</h2>
+                <div class="testimonial-grid">
+                    <div class="testimonial-item">
+                        <img src="/assets/ana-paula.png" alt="Foto Cliente 1">
+                        <p>"Incrível! A energia e a criatividade deste site são contagiantes. Recomendo muito!"</p>
+                        <h4>- Ana Paula</h4>
+                    </div>
+                    <div class="testimonial-item">
+                        <img src="/assets/joao-silva.png" alt="Foto Cliente 2">
+                        <p>"Nunca vi algo tão vibrante e com tanta vida. Minha nova fonte de inspiração!"</p>
+                        <h4>- João Silva</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Entre em Contato</h2>
+                <form class="contact-form">
+                    <input type="text" placeholder="Seu Nome" required>
+                    <input type="email" placeholder="Seu Email" required>
+                    <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Meu Site. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
